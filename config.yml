@@ -7,8 +7,6 @@ backend:
   repo: sseunghyoo-sketc/liimkmu
   branch: main
 
-site_url: https://liimkmu.com
-display_url: https://liimkmu.com
 logo:
   src: /logo.jpg
 
@@ -23,7 +21,7 @@ collections:
     files:
       - name: members
         label: "구성원 관리"
-        file: data/members.json
+        file: members.json
         format: json
         fields:
           - { label: "박사 후 연구원", name: postdocs, widget: list, summary: "{{fields.name_ko}} {{fields.name_en}}", fields: &person [{ label: "이름 (한글)", name: name_ko, widget: string, required: false, hint: "외국인은 비워두세요" }, { label: "이름 (영문)", name: name_en, widget: string }, { label: "사진", name: photo, widget: image, required: false }, { label: "연구 분야 (한글)", name: research_ko, widget: string, required: false }, { label: "연구 분야 (영문)", name: research_en, widget: string, required: false }, { label: "현 소속 (한글)", name: current_ko, widget: string, required: false, hint: "졸업생만 입력" }, { label: "현 소속 (영문)", name: current_en, widget: string, required: false }] }
@@ -56,7 +54,7 @@ collections:
     files:
       - name: news
         label: "연구실 소식"
-        file: data/news.json
+        file: news.json
         format: json
         fields:
           - label: "소식 목록 (위가 최신)"
@@ -77,7 +75,7 @@ collections:
     files:
       - name: research
         label: "연구 과제"
-        file: data/research.json
+        file: research.json
         format: json
         fields:
           - label: "과제 목록"
@@ -101,7 +99,7 @@ collections:
     files:
       - name: publications
         label: "논문 실적"
-        file: data/publications.json
+        file: publications.json
         format: json
         fields:
           - label: "국제 학술지 논문 (위가 최신)"
@@ -133,7 +131,7 @@ collections:
     files:
       - name: teaching
         label: "담당 과목"
-        file: data/teaching.json
+        file: teaching.json
         format: json
         fields:
           - label: "과목 목록"
@@ -153,7 +151,7 @@ collections:
     files:
       - name: professor
         label: "지도교수 정보"
-        file: data/professor.json
+        file: professor.json
         format: json
         fields:
           - { label: "이름 (한글)", name: name_ko, widget: string }
@@ -194,7 +192,7 @@ collections:
     files:
       - name: site
         label: "기본 정보 · 메인 · 배경사진"
-        file: data/site.json
+        file: site.json
         format: json
         fields:
           - { label: "연구실 이름 (한글)", name: lab_name_ko, widget: string }
