@@ -1,12 +1,12 @@
 {
   "lab_name_ko": "스마트건설관리연구실 (LIIM)",
   "lab_name_en": "Laboratory for Integrated Infrastructure Management",
-  "logo": "/images/logo.jpg",
-  "logo_white": "/images/logowhite.png",
+  "logo": "/logo.jpg",
+  "logo_white": "/logowhite.png",
   "hero_title": "KOOKMIN UNIVERSITY",
   "hero_line1": "Power of integration based on Building Information Modeling (BIM)",
   "hero_line2": "for smart and sustainable cities",
-  "hero_image": "/images/hero.jpg",
+  "hero_image": "/hero.jpg",
   "about_ko": "국민대학교 스마트건설관리연구실은 스마트하고 지속 가능한 도시를 위해 BIM (Building Information Modeling)을 기반으로 다양한 분야, 시설 그리고 프로젝트 단계 간의 통합이 가져오는 가치와 잠재력을 중시하며 연구를 수행하고 있습니다. LIIM은 스마트하고 지속 가능한 건설 환경을 구축하기 위해 다음 네 가지 주요 연구 분야에 중점을 두고 있습니다.",
   "about_en": "LIIM at Kookmin University conducts research that values the potential of integration across disciplines, facilities and project phases based on Building Information Modeling (BIM) for smart and sustainable cities. To build a smart and sustainable built environment, LIIM focuses on the four major research areas above.",
   "areas": [
@@ -28,29 +28,29 @@
     }
   ],
   "gallery": [
-    "/images/gallery/01.jpg",
-    "/images/gallery/02.jpg",
-    "/images/gallery/03.jpg",
-    "/images/gallery/04.jpg",
-    "/images/gallery/05.jpg",
-    "/images/gallery/06.jpg",
-    "/images/gallery/07.jpg",
-    "/images/gallery/08.jpg",
-    "/images/gallery/09.jpg"
+    "/gallery-01.jpg",
+    "/gallery-02.jpg",
+    "/gallery-03.jpg",
+    "/gallery-04.jpg",
+    "/gallery-05.jpg",
+    "/gallery-06.jpg",
+    "/gallery-07.jpg",
+    "/gallery-08.jpg",
+    "/gallery-09.jpg"
   ],
   "address_ko": "02707 서울특별시 성북구 정릉로 77 국민대학교 창의공과대학 공학관 237호",
   "address_en": "Suite 237, Engineering Building, 77 Jeongneung-ro, Seongbuk-gu, Seoul, 02707, Korea",
   "tel": "+82-2-910-4694",
   "email": "jikim07@kookmin.ac.kr",
-  "map_image": "/images/mapimg.jpg",
+  "map_image": "/mapimg.jpg",
   "naver_map_url": "https://map.naver.com/p/search/%EA%B5%AD%EB%AF%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B3%B5%ED%95%99%EA%B4%80",
   "banners": {
-    "about": "/images/banners/about.jpg",
-    "members": "/images/banners/members.jpg",
-    "research": "/images/banners/research.jpg",
-    "publication": "/images/banners/publication.jpg",
-    "teaching": "/images/banners/teaching.jpg",
-    "news": "/images/banners/news.jpg",
-    "contact": "/images/banners/contact.jpg"
+    "about": "/about.jpg",
+    "members": "/members.jpg",
+    "research": "/research.jpg",
+    "publication": "/publication.jpg",
+    "teaching": "/teaching.jpg",
+    "news": "/news.jpg",
+    "contact": "/contact.jpg"
   }
 }

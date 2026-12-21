@@ -225,7 +225,7 @@ table.board td .en{display:block;font-size:13px}
 <nav class="topnav"><div class="wrap"><span id="tTel"></span><span id="tMail"></span></div></nav>
 
 <header class="hd"><div class="wrap">
-  <a class="brand" href="#home"><img id="logoTop" src="images/logo.jpg" alt="국민대학교 KOOKMIN UNIVERSITY"><span class="lab"><b id="labKo"></b><small id="labEn"></small></span></a>
+  <a class="brand" href="#home"><img id="logoTop" src="logo.jpg" alt="국민대학교 KOOKMIN UNIVERSITY"><span class="lab"><b id="labKo"></b><small id="labEn"></small></span></a>
   <ul class="gnb" id="gnb"></ul>
   <button class="burger" id="burger" aria-label="메뉴"><i></i><i></i><i></i></button>
 </div></header>
@@ -243,7 +243,7 @@ table.board td .en{display:block;font-size:13px}
       <div><h3 class="htit">CONTACT US<small>연락처</small></h3><ul class="contact-list"></ul></div>
     </section>
     <section class="hsec fade"><div class="banners">
-      <a href="https://www.kookmin.ac.kr/" target="_blank" rel="noopener"><img class="logoImg" src="images/logo.jpg" alt="국민대학교"><span class="tx"><b>건설시스템공학부</b><small>School of Civil and Environmental Engineering</small></span></a>
+      <a href="https://www.kookmin.ac.kr/" target="_blank" rel="noopener"><img class="logoImg" src="logo.jpg" alt="국민대학교"><span class="tx"><b>건설시스템공학부</b><small>School of Civil and Environmental Engineering</small></span></a>
     </div></section>
   </div>
 </main>
@@ -283,7 +283,7 @@ table.board td .en{display:block;font-size:13px}
 </div>
 
 <footer class="ft"><div class="wrap">
-  <div class="fl"><span class="lg"><img id="logoWhite" src="images/logowhite.png" alt="국민대학교"></span><small id="ftLab"></small></div>
+  <div class="fl"><span class="lg"><img id="logoWhite" src="logowhite.png" alt="국민대학교"></span><small id="ftLab"></small></div>
   <div class="fr" id="ftRight"></div>
   <p class="copy">COPYRIGHT © Laboratory for Integrated Infrastructure Management (LIIM) at Kookmin University. ALL RIGHT RESERVED</p>
 </div></footer>
@@ -310,7 +310,7 @@ gnb.innerHTML=MENU.map(m=>`<li data-k="${m.k}"><a href="#${m.items[0][0]}">${m.t
 burger.onclick=()=>gnb.classList.toggle('open');
 
 let D={},NEWS=[];
-Promise.all(FILES.map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
+Promise.all(FILES.map(f=>fetch(`${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
  .then(arr=>{FILES.forEach((f,i)=>D[f]=arr[i]);render();loading.remove();route()})
  .catch(err=>{loading.innerHTML=`내용을 불러오지 못했습니다 (${esc(err.message)}).<br><small>이 홈페이지는 웹 서버(GitHub Pages 등)에서 열어야 합니다. 파일을 더블클릭해서 열면 데이터를 읽을 수 없습니다.</small>`});
 

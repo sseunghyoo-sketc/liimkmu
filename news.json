@@ -6,8 +6,8 @@
       "title_ko": "스탠퍼드대학교 건설및환경공학과 Haeyoung Noh 교수 초청 세미나 및 교류 세션",
       "title_en": "Seminar and sharing session with Prof. Haeyoung Noh (Department of Civil and Environmental Engineering, Stanford University)",
       "images": [
-        "/images/news/n2023_07_1.jpg",
-        "/images/news/n2023_07_2.jpg"
+        "/n2023_07_1.jpg",
+        "/n2023_07_2.jpg"
       ]
     },
     {
@@ -16,7 +16,7 @@
       "title_ko": "2023 홍콩 openBIM / openGIS 어워드 전문연구 부문 대상(Grand Award) 수상, HKABAEIMA [“도로 설계 및 시공의 사면 안정성 분석을 위한 openBIM 적용”]",
       "title_en": "“Grand Award”, The Hong Kong openBIM / openGIS Award 2023, [Professional Research Category], Hong Kong Alliance of Built Asset & Environment Information Management Associations (HKABAEIMA) [“Implementation of openBIM in slope stability analysis of road design and construction”]",
       "images": [
-        "/images/news/n2023_05a_1.jpg"
+        "/n2023_05a_1.jpg"
       ]
     },
     {
@@ -25,8 +25,8 @@
       "title_ko": "김정인 교수와 함께한 학생 한국 연수, “openBIM으로 BIM의 잠재력을 최대한 끌어내기”, 서울",
       "title_en": "Student Study Trip to Korea with Dr. Kim, “Unlocking the Full Potential of Building Information Modelling with openBIM”, Seoul, Korea",
       "images": [
-        "/images/news/n2023_05b_1.jpg",
-        "/images/news/n2023_05b_2.jpg"
+        "/n2023_05b_1.jpg",
+        "/n2023_05b_2.jpg"
       ]
     },
     {
@@ -42,7 +42,7 @@
       "title_ko": "GICC 2022 및 2022 스마트건설 엑스포 개막식 기조연설, “고성능 인프라 시설을 위한 VDC 구현 전략”, 서울",
       "title_en": "Keynote speech for the opening ceremony of Global Infrastructure Cooperation Conference (GICC) 2022 and 2022 Smart Construction Expo, “Virtual Design and Construction (VDC) implementation strategies for high performing infrastructure facilities” Seoul, Korea",
       "images": [
-        "/images/news/n2022_08_1.jpg"
+        "/n2022_08_1.jpg"
       ]
     },
     {
@@ -93,14 +93,14 @@
       "title_ko": "홍콩 건설산업위원회(CIC) 주관 BIM Talks x Research Forum 발표 “수평형 건설 프로젝트를 위한 BIM 적용”",
       "title_en": "\"Implementation of Building Information Modeling for horizontal construction projects\" for BIM Talks x Research Forum organized by Construction Industry Council (CIC), Hong Kong",
       "images": [
-        "/images/news/n2019_02b_1.jpg",
-        "/images/news/n2019_02b_2.jpg",
-        "/images/news/n2019_02b_3.jpg",
-        "/images/news/n2019_02b_4.jpg",
-        "/images/news/n2019_02b_5.jpg",
-        "/images/news/n2019_02b_6.jpg",
-        "/images/news/n2019_02b_7.jpg",
-        "/images/news/n2019_02b_8.jpg"
+        "/n2019_02b_1.jpg",
+        "/n2019_02b_2.jpg",
+        "/n2019_02b_3.jpg",
+        "/n2019_02b_4.jpg",
+        "/n2019_02b_5.jpg",
+        "/n2019_02b_6.jpg",
+        "/n2019_02b_7.jpg",
+        "/n2019_02b_8.jpg"
       ]
     }
   ]

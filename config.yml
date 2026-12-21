@@ -4,16 +4,16 @@
 # ============================================================
 backend:
   name: github
-  repo: YOUR-GITHUB-ID/YOUR-REPO-NAME   # ← 예: seunghyo-lee/liimkmu
+  repo: sseunghyoo-sketc/liimkmu
   branch: main
 
 site_url: https://liimkmu.com
 display_url: https://liimkmu.com
 logo:
-  src: /images/logo.jpg
+  src: /logo.jpg
 
-media_folder: images/uploads      # 관리자에서 올린 사진이 저장되는 폴더
-public_folder: /images/uploads
+media_folder: uploads      # 관리자에서 올린 사진이 저장되는 폴더
+public_folder: /uploads
 
 collections:
   # ---------------- 구성원 ----------------
