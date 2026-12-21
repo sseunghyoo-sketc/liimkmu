@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "year": "2023",
+      "month": "07",
+      "title_ko": "스탠퍼드대학교 건설및환경공학과 Haeyoung Noh 교수 초청 세미나 및 교류 세션",
+      "title_en": "Seminar and sharing session with Prof. Haeyoung Noh (Department of Civil and Environmental Engineering, Stanford University)",
+      "images": [
+        "/images/news/n2023_07_1.jpg",
+        "/images/news/n2023_07_2.jpg"
+      ]
+    },
+    {
+      "year": "2023",
+      "month": "05",
+      "title_ko": "2023 홍콩 openBIM / openGIS 어워드 전문연구 부문 대상(Grand Award) 수상, HKABAEIMA [“도로 설계 및 시공의 사면 안정성 분석을 위한 openBIM 적용”]",
+      "title_en": "“Grand Award”, The Hong Kong openBIM / openGIS Award 2023, [Professional Research Category], Hong Kong Alliance of Built Asset & Environment Information Management Associations (HKABAEIMA) [“Implementation of openBIM in slope stability analysis of road design and construction”]",
+      "images": [
+        "/images/news/n2023_05a_1.jpg"
+      ]
+    },
+    {
+      "year": "2023",
+      "month": "05",
+      "title_ko": "김정인 교수와 함께한 학생 한국 연수, “openBIM으로 BIM의 잠재력을 최대한 끌어내기”, 서울",
+      "title_en": "Student Study Trip to Korea with Dr. Kim, “Unlocking the Full Potential of Building Information Modelling with openBIM”, Seoul, Korea",
+      "images": [
+        "/images/news/n2023_05b_1.jpg",
+        "/images/news/n2023_05b_2.jpg"
+      ]
+    },
+    {
+      "year": "2022",
+      "month": "12",
+      "title_ko": "홍콩 배수국(Drainage Services Department) 대상 강연 “인프라 시스템을 위한 BIM 적용”",
+      "title_en": "\"BIM Application for Infrastructure System” for Drainage Services Department, Hong Kong",
+      "images": []
+    },
+    {
+      "year": "2022",
+      "month": "08",
+      "title_ko": "GICC 2022 및 2022 스마트건설 엑스포 개막식 기조연설, “고성능 인프라 시설을 위한 VDC 구현 전략”, 서울",
+      "title_en": "Keynote speech for the opening ceremony of Global Infrastructure Cooperation Conference (GICC) 2022 and 2022 Smart Construction Expo, “Virtual Design and Construction (VDC) implementation strategies for high performing infrastructure facilities” Seoul, Korea",
+      "images": [
+        "/images/news/n2022_08_1.jpg"
+      ]
+    },
+    {
+      "year": "2022",
+      "month": "07",
+      "title_ko": "SBE 2022 Seoul 최우수 기술논문상 수상, 국제건설혁신연구협의회(CIB)",
+      "title_en": "Best Technical Paper Award, Sustainable Built Environment (SBE) 2022 Seoul, Seoul, South Korea, International Council for Research and Innovation in Building and Construction (CIB)",
+      "images": []
+    },
+    {
+      "year": "2020",
+      "month": "03",
+      "title_ko": "ASCE Journal of Management in Engineering 2019 우수 심사위원 선정, 미국토목학회(ASCE)",
+      "title_en": "2019 Outstanding Reviewer, ASCE Journal of Management in Engineering, American Society of Civil Engineers (ASCE)",
+      "images": []
+    },
+    {
+      "year": "2019",
+      "month": "07",
+      "title_ko": "i3CDE 2019 최우수 발표상 수상, 말레이시아 페낭, 한국CDE학회",
+      "title_en": "Best Presentation Award, The 2019 International Congress and Conferences on Computational Design and Engineering (i3CDE 2019), Penang, Malaysia, Society for Computational Design and Engineering",
+      "images": []
+    },
+    {
+      "year": "2019",
+      "month": "04",
+      "title_ko": "bSHK 2019 컨퍼런스 발표 “VDC 구현에 관한 최근 연구 성과”, 홍콩",
+      "title_en": "\"Recent Research Achievements in the Implementation of Virtual Design and Construction (VDC)\" for bSHK 2019 Conference: The Next Phase in BIM Revolution - Smart Technology in Digital Construction, Hong Kong",
+      "images": []
+    },
+    {
+      "year": "2019",
+      "month": "03",
+      "title_ko": "ASCE Journal of Management in Engineering 2019 우수 심사위원 선정, 미국토목학회(ASCE)",
+      "title_en": "2019 Outstanding Reviewer, ASCE Journal of Management in Engineering, American Society of Civil Engineers (ASCE)",
+      "images": []
+    },
+    {
+      "year": "2019",
+      "month": "02",
+      "title_ko": "Journal of Computational Design and Engineering 2018 우수 심사위원 선정, 한국CDE학회",
+      "title_en": "2018 Outstanding Reviewer, Journal of Computational Design and Engineering, Society for Computational Design and Engineering",
+      "images": []
+    },
+    {
+      "year": "2019",
+      "month": "02",
+      "title_ko": "홍콩 건설산업위원회(CIC) 주관 BIM Talks x Research Forum 발표 “수평형 건설 프로젝트를 위한 BIM 적용”",
+      "title_en": "\"Implementation of Building Information Modeling for horizontal construction projects\" for BIM Talks x Research Forum organized by Construction Industry Council (CIC), Hong Kong",
+      "images": [
+        "/images/news/n2019_02b_1.jpg",
+        "/images/news/n2019_02b_2.jpg",
+        "/images/news/n2019_02b_3.jpg",
+        "/images/news/n2019_02b_4.jpg",
+        "/images/news/n2019_02b_5.jpg",
+        "/images/news/n2019_02b_6.jpg",
+        "/images/news/n2019_02b_7.jpg",
+        "/images/news/n2019_02b_8.jpg"
+      ]
+    }
+  ]
+}

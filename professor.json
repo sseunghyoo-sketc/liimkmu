@@ -1,0 +1,277 @@
+{
+  "name_ko": "김 정 인",
+  "name_en": "Kim, Jung In",
+  "degree": "Ph.D., PE · Associate Professor",
+  "photo": "/images/prof.jpg",
+  "info": [
+    {
+      "label": "소속",
+      "value": "국민대학교 건설시스템공학부 부교수",
+      "value_en": "School of Civil and Environmental Engineering, Kookmin University"
+    },
+    {
+      "label": "Office",
+      "value": "공학관 237호 (Tel. 02-910-4694)",
+      "value_en": "Suite 237, Engineering Building"
+    },
+    {
+      "label": "E-mail",
+      "value": "jikim07@kookmin.ac.kr",
+      "value_en": ""
+    },
+    {
+      "label": "Teaching",
+      "value": "0589902 전산응용, 1649801 해외투자개발사업관리",
+      "value_en": "Application of Computational Method / Overseas Investment Development Project Management"
+    },
+    {
+      "label": "Research Areas",
+      "value": "VDC, 도로 BIM, 스마트·지속가능 인프라, 건설 프로젝트 관리, 모니터링 자동화, 오프사이트 건설",
+      "value_en": ""
+    }
+  ],
+  "cv": [
+    {
+      "title_ko": "약력",
+      "title_en": "Biography",
+      "body_ko": "김정인 교수는 서울대학교에서 학사 및 석사 학위를, 스탠퍼드대학교 건설및환경공학과에서 석사 및 박사 학위를 취득하였습니다. 2024년 국민대학교에 부임하기 전에는 홍콩시립대학교(City University of Hong Kong)에서 부교수로 재직하였으며, 2016년부터 2018년까지 스탠퍼드대학교 CIFE(Center for Integrated Facility Engineering)에서 박사 후 연구원으로 근무하였습니다. 가상 설계 및 시공(VDC)을 적용하여 지속 가능하고 스마트한 인프라 및 에너지 시스템을 통합적으로 개발·관리하는 연구에 주력하고 있습니다.",
+      "body_en": "Prof. Kim received the BS and MS degrees from Seoul National University. He also received the MS and Ph.D. degrees in the Department of Civil and Environmental Engineering from Stanford University. Before joining Kookmin University in 2024, he worked for City University of Hong Kong as an Associate Professor. He also worked for the Center for Integrated Facility Engineering (CIFE) at Stanford University as a Post-Doctoral Research Fellow between 2016 and 2018. His research focus is on the implementation of Virtual Design and Construction (VDC) to develop and manage sustainable and smart infrastructure and energy systems in an integrated manner.",
+      "items": []
+    },
+    {
+      "title_ko": "연구 분야",
+      "title_en": "Research Interests/Areas",
+      "body_ko": "",
+      "body_en": "",
+      "items": [
+        {
+          "heading": false,
+          "ko": "인프라 시스템의 가상 설계 및 시공(VDC)",
+          "en": "Virtual Design and Construction (VDC) on Infrastructure Systems"
+        },
+        {
+          "heading": false,
+          "ko": "도로 사업을 위한 건설정보모델링(BIM)",
+          "en": "Building Information Modeling (BIM) for Road Projects"
+        },
+        {
+          "heading": false,
+          "ko": "스마트하고 지속 가능한 인프라 개발",
+          "en": "Smart and Sustainable Infrastructure Development"
+        },
+        {
+          "heading": false,
+          "ko": "건설 프로젝트 관리",
+          "en": "Construction Project Management"
+        },
+        {
+          "heading": false,
+          "ko": "모니터링 자동화",
+          "en": "Automated Monitoring"
+        },
+        {
+          "heading": false,
+          "ko": "오프사이트(공장제작) 건설",
+          "en": "Off-site Construction"
+        }
+      ]
+    },
+    {
+      "title_ko": "자격",
+      "title_en": "Professional Certifications",
+      "body_ko": "",
+      "body_en": "",
+      "items": [
+        {
+          "heading": false,
+          "ko": "미국 캘리포니아주 토목 기술사(PE)",
+          "en": "Professional Engineer in Civil Engineering, California, USA"
+        },
+        {
+          "heading": false,
+          "ko": "대한민국 토목기사",
+          "en": "Engineer-In-Training for Civil Engineering, South Korea"
+        }
+      ]
+    },
+    {
+      "title_ko": "경력",
+      "title_en": "Employment History",
+      "body_ko": "",
+      "body_en": "",
+      "items": [
+        {
+          "heading": true,
+          "ko": "현 직위",
+          "en": "A. Present Academic Position"
+        },
+        {
+          "heading": false,
+          "ko": "2026.09 – 현재: 국민대학교 건설시스템공학부 부교수",
+          "en": "2026.09 – Present: Associate Professor, School of Civil and Environmental Engineering, Kookmin University"
+        },
+        {
+          "heading": false,
+          "ko": "2024.09 – 2026.08: 국민대학교 건설시스템공학부 조교수",
+          "en": "2024.09 – 2026.08: Assistant Professor, School of Civil and Environmental Engineering, Kookmin University"
+        },
+        {
+          "heading": true,
+          "ko": "이전 학계 경력",
+          "en": "B. Previous Academic Position"
+        },
+        {
+          "heading": false,
+          "ko": "2024.07 – 2024.08: 홍콩시립대학교 건축토목공학과 부교수",
+          "en": "2024.07 – 2024.08: Associate Professor, Department of Architecture and Civil Engineering, City University of Hong Kong"
+        },
+        {
+          "heading": false,
+          "ko": "2018.07 – 2024.06: 홍콩시립대학교 건축토목공학과 조교수",
+          "en": "2018.07 – 2024.06: Assistant Professor, Department of Architecture and Civil Engineering, City University of Hong Kong"
+        },
+        {
+          "heading": false,
+          "ko": "2016.07 – 2018.07: 스탠퍼드대학교 CIFE 박사 후 연구원",
+          "en": "2016.07 – 2018.07: Post-Doctoral Research Fellow, Center for Integrated Facility Engineering (CIFE), Stanford University"
+        },
+        {
+          "heading": true,
+          "ko": "산업계 경력",
+          "en": "C. Industry Experience"
+        },
+        {
+          "heading": false,
+          "ko": "한국건설산업연구원(CERIK), 서울",
+          "en": "Construction and Economy Research Institute of Korea (CERIK), Seoul, Korea"
+        },
+        {
+          "heading": false,
+          "ko": "(주)건화, 서울",
+          "en": "Kunhwa Engineering Co., Ltd., Seoul, Korea"
+        }
+      ]
+    },
+    {
+      "title_ko": "대외 활동",
+      "title_en": "Professional Services",
+      "body_ko": "",
+      "body_en": "",
+      "items": [
+        {
+          "heading": false,
+          "ko": "ASCE Journal of Management in Engineering 편집위원",
+          "en": "Editorial Board Member, ASCE Journal of Management in Engineering"
+        },
+        {
+          "heading": false,
+          "ko": "한국CDE학회(CDE) 위원",
+          "en": "Committee member of Society for Computational Design and Engineering (CDE)"
+        },
+        {
+          "heading": false,
+          "ko": "ICCEPM(International Consortium of Construction Engineering and Project Management) 이사",
+          "en": "Board of directors for the International Consortium of Construction Engineering and Project Management (ICCEPM)"
+        },
+        {
+          "heading": false,
+          "ko": "buildingSMART Korea 발간 BIM 매거진 편집장",
+          "en": "Editor-in-chief for BIM magazine published by buildingSMART Korea"
+        },
+        {
+          "heading": false,
+          "ko": "홍콩 건설산업위원회(CIC) BIM 경진대회 조직위원",
+          "en": "Organizing Committee for Construction Industry Council (CIC) BIM Competition in Hong Kong"
+        },
+        {
+          "heading": false,
+          "ko": "buildingSMART International Awards 2020 심사위원",
+          "en": "Jury Member, buildingSMART International Awards 2020"
+        },
+        {
+          "heading": false,
+          "ko": "Automation in Construction 논문 심사위원",
+          "en": "Reviewer, Automation in Construction"
+        },
+        {
+          "heading": false,
+          "ko": "Tunnelling and Underground Space Technology 논문 심사위원",
+          "en": "Reviewer, Tunnelling and Underground Space Technology"
+        },
+        {
+          "heading": false,
+          "ko": "Sustainable Cities and Society 논문 심사위원",
+          "en": "Reviewer, Sustainable Cities and Society"
+        }
+      ]
+    },
+    {
+      "title_ko": "학회 활동",
+      "title_en": "Professional Affiliations",
+      "body_ko": "",
+      "body_en": "",
+      "items": [
+        {
+          "heading": false,
+          "ko": "미국토목학회",
+          "en": "American Society of Civil Engineers (ASCE)"
+        },
+        {
+          "heading": false,
+          "ko": "아시아·오스트랄라시아 도로공학협회",
+          "en": "The Road Engineering Association of Asia & Australasia (REAAA)"
+        },
+        {
+          "heading": false,
+          "ko": "미국 교통연구위원회(TRB) 인프라 BIM 소위원회(ABJ95)",
+          "en": "Transportation Research Board (TRB): ABJ95 sub-committee on BIM for Infrastructure"
+        },
+        {
+          "heading": false,
+          "ko": "한국도로교통협회",
+          "en": "Korean Road & Transportation Association (KRTA)"
+        },
+        {
+          "heading": false,
+          "ko": "대한토목학회",
+          "en": "Korean Society of Civil Engineers (KSCE)"
+        },
+        {
+          "heading": false,
+          "ko": "재미한인 건설공학 및 프로젝트관리 협회",
+          "en": "Korean-American Construction Engineering and Project Management Association (KACEPMA)"
+        },
+        {
+          "heading": false,
+          "ko": "한국건설관리학회",
+          "en": "Korea Institute of Construction Engineering and Management (KICEM)"
+        },
+        {
+          "heading": false,
+          "ko": "국제터널지하공간협회",
+          "en": "International Tunnelling and Underground Space Association (ITA)"
+        },
+        {
+          "heading": false,
+          "ko": "홍콩 DfMA(제조·조립을 고려한 설계) 연합",
+          "en": "Design for Manufacture and Assembly (DfMA) Alliance in Hong Kong"
+        },
+        {
+          "heading": false,
+          "ko": "한국CDE학회",
+          "en": "Society for Computational Design and Engineering (CDE)"
+        },
+        {
+          "heading": false,
+          "ko": "한국BIM학회",
+          "en": "Korean Institute of Building Information Modeling"
+        },
+        {
+          "heading": false,
+          "ko": "한국도로학회",
+          "en": "Korean Society of Road Engineers"
+        }
+      ]
+    }
+  ]
+}

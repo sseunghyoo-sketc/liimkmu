@@ -1,0 +1,237 @@
+{
+  "postdocs": [
+    {
+      "name_ko": "",
+      "name_en": "Dr. Muhammad Shoaib Khan",
+      "photo": "/images/members/muhammad-shoaib-khan.jpg",
+      "research_ko": "디지털 트윈, 건설 로봇, 에이전틱 AI, 대규모 언어모델(LLM)",
+      "research_en": "Digital Twins, Construction Robots, Agentic AI, LLMs",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "Dr. Zhihao Ren",
+      "photo": "/images/members/zhihao-ren.jpg",
+      "research_ko": "지하철역의 승객 적응형 동적 제어",
+      "research_en": "Dynamic passenger-adaptive control for subway stations",
+      "current_ko": "",
+      "current_en": ""
+    }
+  ],
+  "ms_students": [
+    {
+      "name_ko": "김희중",
+      "name_en": "Kim Heejung",
+      "photo": "/images/members/kim-heejung.jpg",
+      "research_ko": "",
+      "research_en": "",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "장주희",
+      "name_en": "Jang Joohee",
+      "photo": "/images/members/jang-joohee.jpg",
+      "research_ko": "로봇 POI 온톨로지 구축",
+      "research_en": "Ontology Construction for Robot POIs (Points of Interest)",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "ZENG Xiangyi",
+      "photo": "/images/members/zeng-xiangyi.jpg",
+      "research_ko": "BIM 및 IFC 기반 건설 자동화",
+      "research_en": "BIM and IFC Construction Automation",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "이현채",
+      "name_en": "Lee Hyunchae",
+      "photo": "/images/members/lee-hyunchae.jpg",
+      "research_ko": "텅스텐 설계 안정성 및 온톨로지 구축",
+      "research_en": "Tungsten Design Stability and Ontology Construction",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "이승효",
+      "name_en": "Lee Seunghyo",
+      "photo": "/images/members/lee-seunghyo.jpg",
+      "research_ko": "AI 데이터센터 설계 단계 온톨로지 구축",
+      "research_en": "Ontology Construction for the Design Phase of AI Data Centers",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "김태연",
+      "name_en": "Kim Taeyeon",
+      "photo": "/images/members/kim-taeyeon.jpg",
+      "research_ko": "",
+      "research_en": "",
+      "current_ko": "",
+      "current_en": ""
+    }
+  ],
+  "phd_kookmin": [
+    {
+      "name_ko": "",
+      "name_en": "HTOO THIRI HTET",
+      "photo": "/images/members/htoo-thiri-htet.jpg",
+      "research_ko": "에이전틱 AI, BIM/IFC 상호운용성, XR·디지털 트윈, 건설 안전·자동화를 위한 AI",
+      "research_en": "Agentic AI · BIM/IFC Interoperability · XR & Digital Twins · AI for Construction Safety and Automation",
+      "current_ko": "",
+      "current_en": ""
+    }
+  ],
+  "phd_cityu": [
+    {
+      "name_ko": "",
+      "name_en": "Shuhan Yang",
+      "photo": "/images/members/shuhan-yang.jpg",
+      "research_ko": "Q-러닝 기반 일정 최적화",
+      "research_en": "Q-learning-based Schedule Optimization",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "Ke Dai",
+      "photo": "/images/members/ke-dai.jpg",
+      "research_ko": "도로 사업을 위한 BIM 기반 사면 설계 최적화",
+      "research_en": "BIM-based slope design optimization for road projects",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "Sining Li",
+      "photo": "/images/members/sining-li.jpg",
+      "research_ko": "BIM 및 GIS 기반 도시 도로 유지보수 계획",
+      "research_en": "Urban road maintenance planning based on BIM and GIS",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "Zeru Liu",
+      "photo": "/images/members/zeru-liu.jpg",
+      "research_ko": "BIM 기반 철도 선로 시설 관리",
+      "research_en": "BIM-based railway track facility management",
+      "current_ko": "",
+      "current_en": ""
+    },
+    {
+      "name_ko": "",
+      "name_en": "Wuhao Huang",
+      "photo": "/images/members/wuhao-huang.jpg",
+      "research_ko": "BIM 기반 자율주행차(AV)용 스마트 도로",
+      "research_en": "Smart road for autonomous vehicle (AV) based on BIM",
+      "current_ko": "",
+      "current_en": ""
+    }
+  ],
+  "alumni_ms": [
+    {
+      "name_ko": "김성현",
+      "name_en": "Kim Seonghyeun",
+      "photo": "/images/members/kim-seonghyeun.jpg",
+      "research_ko": "AWP 플랜트",
+      "research_en": "Advanced Work Packaging (AWP) for Plant Projects",
+      "current_ko": "",
+      "current_en": ""
+    }
+  ],
+  "alumni_phd": [
+    {
+      "name_ko": "",
+      "name_en": "Dr. Hejun Xu",
+      "photo": "/images/members/hejun-xu.jpg",
+      "research_ko": "건물 정보화, 건물 에너지 소비 시뮬레이션 및 건물 탄소 배출",
+      "research_en": "Building informatization, building energy consumption simulation and building carbon emissions",
+      "current_ko": "중국 장쑤과기대학교 토목건축학원 조교수",
+      "current_en": "Assistant Professor, School of Civil Engineering and Architecture, Jiangsu University of Science and Technology, Zhenjiang, Jiangsu, China"
+    },
+    {
+      "name_ko": "",
+      "name_en": "Dr. Yuanyuan Tian",
+      "photo": "/images/members/yuanyuan-tian.jpg",
+      "research_ko": "딥러닝 기반 현장 건설 근로자 활동 인식 프레임워크",
+      "research_en": "Deep learning-based activity recognition framework for on-site construction workers",
+      "current_ko": "중국 우이대학교 건축토목공학원 조교수",
+      "current_en": "Assistant Professor, School of Architecture and Civil Engineering, Wuyi university"
+    }
+  ],
+  "qualifying_panel": [
+    {
+      "name": "FU Yumeng"
+    },
+    {
+      "name": "HUANG Qi"
+    },
+    {
+      "name": "HUANG Yongjian"
+    },
+    {
+      "name": "LI Jiale"
+    },
+    {
+      "name": "LI Siyue"
+    },
+    {
+      "name": "LI Xiangyu"
+    },
+    {
+      "name": "LU Zhongyang"
+    },
+    {
+      "name": "MA Rui"
+    },
+    {
+      "name": "WANG Shasha"
+    },
+    {
+      "name": "XU Qianru"
+    },
+    {
+      "name": "YAN Yuanzhong"
+    },
+    {
+      "name": "YANG Jiake"
+    },
+    {
+      "name": "YU Jingyi"
+    },
+    {
+      "name": "ZHANG Chenhao"
+    },
+    {
+      "name": "ZHANG Danni"
+    }
+  ],
+  "other_alumni": [
+    {
+      "group_ko": "박사 학위심사 위원 참여",
+      "group_en": "Former Ph.D. Committee",
+      "name": "Dr. Yujin Lee (Stanford University)",
+      "desc_ko": "마이크로소프트",
+      "desc_en": "Microsoft Corporation"
+    },
+    {
+      "group_ko": "前 박사 연구원",
+      "group_en": "Former Ph.D. Researcher",
+      "name": "Dr. Bin Xue (City University of Hong Kong)",
+      "desc_ko": "중국 충칭대학교 공공정책행정학원 부교수",
+      "desc_en": "Associate Professor, School of Public Policy and Administration, Chongqing University"
+    },
+    {
+      "group_ko": "前 박사 후 연구원",
+      "group_en": "Former Postdoc.",
+      "name": "Dr. Xingbin Chen (City University of Hong Kong)",
+      "desc_ko": "중국 화남농업대학교 수리토목공학원 조교수",
+      "desc_en": "Assistant professor, College of Water Conservancy and Civil Engineering, South China Agricultural University"
+    }
+  ]
+}

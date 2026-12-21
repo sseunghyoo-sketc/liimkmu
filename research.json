@@ -1,0 +1,94 @@
+{
+  "projects": [
+    {
+      "title_ko": "OpenBIM 기반 통합 도시 도로 유지보수 계획 프레임워크",
+      "title_en": "OpenBIM-based Integrated Urban Road Rehabilitation Planning Framework",
+      "grant": "Grant No.: 9043355 / UGC HK, PI",
+      "body_ko": "OpenBIM, OpenGIS 및 도메인 별 분석 도구를 통합한 정형화 된 도시 도로 보수 데이터 모델을 개발하는 연구입니다. 이러한 통합을 통해 다양한 데이터와 계산 자원을 활용하여 고해상도 평가를 동기화하고, 체계적이고 일관된 도시 도로 보수 계획 및 관리를 지원할 수 있습니다.",
+      "body_en": "This research develops a formalized urban road rehabilitation data model that integrates OpenBIM, OpenGIS and domain-specific analysis tools. The integration draws on diverse data and computational resources to synchronize high-resolution assessments and to support systematic, consistent urban road rehabilitation planning and management.",
+      "image": "/images/research/01.jpg",
+      "caption_ko": "통합 도시 도로 보수 및 계획 및 관리 프로세스의 개략적 구현",
+      "caption_en": "Schematic implementation of the integrated urban road rehabilitation planning and management process"
+    },
+    {
+      "title_ko": "BIM 기반 도로 사면 설계 최적화 연구",
+      "title_en": "BIM-based Design Optimization for Road Slopes",
+      "grant": "Grant No.: 9231342, PI",
+      "body_ko": "이 연구는 도로 사면 설계에 필요한 단편적이고 이질적인 데이터를 식별하고 통합하는 것을 목표로 합니다. 이를 위해 산업 기반 클래스 (Industry Foundation Classes, IFC) 확장을 활용하여 상호 운용성을 향상시키고, 도로 사면 설계의 전체 프로세스를 정형화하고 자동화하는 연구를 수행하고 있습니다. 또한, 이를 구현하기 위한 프로토타입이 개발되었으며, 연구 범위는 개선된 데이터 교환 프로세스를 지원하는 설계 최적화 분야까지 확장되었습니다.",
+      "body_en": "This research aims to identify and integrate the fragmented, heterogeneous data required for road slope design. It uses Industry Foundation Classes (IFC) extensions to improve interoperability, and formalizes and automates the entire road slope design process. A prototype has been developed to implement this, and the scope has been extended to design optimization supported by the improved data exchange process.",
+      "image": "/images/research/02.jpg",
+      "caption_ko": "BIM 기반 도로 사업을 위한 통합 사면 안정성 분석 구현 프로세스",
+      "caption_en": "Implementation process of integrated slope stability analysis for BIM-based road projects"
+    },
+    {
+      "title_ko": "Q-러닝 기반 자원 제약 하의 경암층 터널 굴착 일정 생성 연구",
+      "title_en": "Q-learning-based Generation of Excavation Schedules for Hard Rock Tunnels under Resource Constraints",
+      "grant": "Grant No.: 9048140 / UGC HK, PI",
+      "body_ko": "자원 제약이 있는 경암층 터널 프로젝트를 위한 체계적인 일정 평가 방법론 개발\n경암층 터널 프로젝트의 일정 최적화를 위한 Q-러닝 기반 방법론 개발",
+      "body_en": "Development of a systematic schedule evaluation methodology for resource-constrained hard rock tunnel projects\nDevelopment of a Q-learning-based methodology for schedule optimization of hard rock tunnel projects",
+      "image": "/images/research/03.jpg",
+      "caption_ko": "자원 제약이 있는 경암층 지반 터널 프로젝트를 위한 제안된 일정 평가 및 Q-러닝 기반 일정 최적화 방법론 검증을 위한 사례연구",
+      "caption_en": "Case study validating the proposed schedule evaluation and Q-learning-based schedule optimization methodology for resource-constrained hard rock tunnel projects"
+    },
+    {
+      "title_ko": "스마트 도시 개발을 위한 BIM 기반 통합 지하철역 열 제어 방법론 연구",
+      "title_en": "BIM-based Integrated Thermal Control Methodology for Subway Stations toward Smart City Development",
+      "grant": "Grant No.: 9229067, PI",
+      "body_ko": "승객 적응형 동적 열 제어 전략의 에너지 절감 효과를 평가하는 방법론 제안\n건물 에너지 모델링(Building Energy Modeling)과 승객 흐름 시뮬레이션을 통합하여 방법론을 개발\nAnyLogic 및 EnergyPlus를 활용하여 방법론을 구현하는 프로토타입을 개발\n해당 방법론을 홍콩 지하철역에 적용\n적응형 제어를 통해 열적 쾌적성을 크게 저해하지 않으면서 냉방 에너지를 1.8%~24.4% 절감 가능",
+      "body_en": "Proposed a methodology for assessing the energy savings of passenger-adaptive dynamic thermal control strategies\nDeveloped the methodology by integrating Building Energy Modeling with passenger flow simulation\nDeveloped a prototype implementing the methodology with AnyLogic and EnergyPlus\nApplied the methodology to a subway station in Hong Kong\nAdaptive control can cut cooling energy by 1.8%–24.4% without significantly compromising thermal comfort",
+      "image": "/images/research/04.jpg",
+      "caption_ko": "BIM을 기반으로 한 승객 흐름 시뮬레이션과 에너지 성능 시뮬레이션의 통합 및 이를 활용한 지하철역 사례 분석 결과",
+      "caption_en": "Integration of BIM-based passenger flow simulation and energy performance simulation, with case study results for a subway station"
+    },
+    {
+      "title_ko": "BIM 기반 철도 시스템 통합 시설 관리 체계 연구",
+      "title_en": "BIM-based Integrated Facility Management Framework for Railway Systems",
+      "grant": "Grant No.: 7005972, PI",
+      "body_ko": "이 연구는 BIM 기반 철도 선로 시설 관리 체계를 정립합니다. 첫 번째 단계로, 다양한 출처의 정보를 IFC 기반 OpenBIM 환경에 통합하고 시각화합니다. 그 다음, 머신러닝 알고리즘을 활용하여 선로 결함의 열화과정과 상호관계를 분석합니다. 마지막으로, 시설 관리 계획을 최적화합니다.",
+      "body_en": "This research establishes a BIM-based facility management framework for railway tracks. First, information from various sources is integrated and visualized in an IFC-based OpenBIM environment. Next, machine learning algorithms are used to analyze the deterioration of track defects and how they relate to one another. Finally, the facility management plan is optimized.",
+      "image": "/images/research/05.jpg",
+      "caption_ko": "철도 선로를 위한 임시 BIM 기반 통합 시설 관리 체계",
+      "caption_en": "Preliminary BIM-based integrated facility management framework for railway tracks"
+    },
+    {
+      "title_ko": "현장 건설 근로자를 위한 딥러닝 기반 활동 인식 체계 연구",
+      "title_en": "Deep Learning-based Activity Recognition Framework for On-site Construction Workers",
+      "grant": "Grant No.: 9042975 / UGC HK, PI",
+      "body_ko": "딥러닝 기술이 발전함에 따라 GCNs (Graph Convolutional Networks)는 골격 기반 행동 인식에 서 뛰어난 성능을 보이고 있습니다. 그러나, 기존 GCN 모델은 주로 신체 연결 구조에 의존하며, 이는 복잡한 작업을 분석하는 데 최적화되지 않은 경우가 많습니다. 본 연구에서는 신체 분절을 기반으로 한 위상적 그래프 접근 방식을 도입합니다. 또한, 다중 입력 스트림 주의 MISA (Multiple-Input Streams Attention) 네트워크를 활용하여, GCN이 보다 포괄적인 입력 그래프를 처리할 수 있도록 개선했습니다. 이 네트워크는 모션 데이터와 주의 블록을 통합하여 GCN의 성능을 향상시킵니다. CML (Construction Motion Library) 데이터셋을 활용한 실험에서 약 84.94%의 정확도를 달성하였으며, 본 연구의 방법론이 기존 방법보다 우수함을 입증하였습니다.",
+      "body_en": "As deep learning has advanced, Graph Convolutional Networks (GCNs) have shown outstanding performance in skeleton-based action recognition. However, existing GCN models rely mainly on the body's physical connections, which are often not well suited to analyzing complex tasks. This research introduces a topological graph approach based on body segments, and uses a Multiple-Input Streams Attention (MISA) network so that the GCN can process more comprehensive input graphs. The network combines motion data with attention blocks to improve GCN performance. Experiments on the Construction Motion Library (CML) dataset reached an accuracy of about 84.94%, showing that the method outperforms existing approaches.",
+      "image": "/images/research/06.jpg",
+      "caption_ko": "신체 분절 표현 기법을 활용한 골격 기반 건설 근로자 행동 인식을 위한 MISA 네트워크",
+      "caption_en": "MISA network for skeleton-based construction workers' action recognition using body-segment representation strategies"
+    },
+    {
+      "title_ko": "CityGML을 위한 LOD2ES: IFC 기반 건물 요소 추출 및 에너지 시뮬레이션을 위한 새로운 수준의 상세 모델",
+      "title_en": "LOD2ES for CityGML: A Novel Level of Details Model for IFC-based Building Features Extraction and Energy Simulation",
+      "grant": "Grant No.: 9239042, PI",
+      "body_ko": "도시 규모의 에너지 소비 시뮬레이션은 일반적으로 LOD2형식을 사용합니다. 그러나, 기존 LOD2 모델은 포함하는 정보가 제한적이며, 계산 결과의 정확성이 떨어지는 문제가 있습니다. 본 연구에서는 IFC(Industry Foundation Classes) 기반의 LOD2ES 모델을 제안하며, 상향식 모델링 기법을 함께 제공합니다. 이를 통해 LOD2ES는 보다 많은 정보를 유지하면서도 모델링 시간과 비용을 절감할 수 있습니다.",
+      "body_en": "Urban-scale energy consumption simulation usually relies on the LOD2 format. However, existing LOD2 models hold limited information, which lowers the accuracy of the results. This research proposes an IFC (Industry Foundation Classes)-based LOD2ES model together with a bottom-up modeling technique, so that LOD2ES keeps more information while reducing modeling time and cost.",
+      "image": "/images/research/07.jpg",
+      "caption_ko": "LOD2를 LOD2ES로 확장하는 프레임워크",
+      "caption_en": "Framework for extending LOD2 to LOD2ES"
+    },
+    {
+      "title_ko": "홍콩의 건설공학 교육을 위한 BIM과 VR 기술 통합 연구",
+      "title_en": "Integrating BIM and VR Technologies for Construction Engineering Education in Hong Kong",
+      "grant": "Grant No.: 6000703, PI",
+      "body_ko": "BIM 기반 VR 애플리케이션이 빠르게 발전하고 있음에도 불구하고, 건설 산업에서는 해당 기술을 평가할 수 있는 전문적인 평가 프레임워크가 존재하지 않습니다. 본 연구팀은 기존 연구를 광범위하게 검토하고 전문가 인터뷰를 진행한 후, BIM 기반 VR 애플리케이션을 평가하기 위한 프레임워크를 제안하였습니다.이 프레임워크는 3단계, 5개 평가 영역, 14개 기준, 29개 지표로 구성되며, 프로젝트의 설계 단계를 중심으로 평가가 이루어집니다. 연구팀은 프레임워크의 유용성을 평가하기 위해 홍콩의 BIM 기반 설계 프로젝트를 활용하여 5개의 BIM 기반 VR 애플리케이션에 적용하였습니다. 또한, 전문가 인터뷰를 통해 프레임워크의 포괄성과 적절성에 대한 논의를 진행하였습니다. 연구 결과, 해당 프레임워크가 포괄적인 평가 기준과 지표를 정량적이고 유연한 방식으로 일관되게 평가할 수 있음이 확인되었습니다.",
+      "body_en": "Although BIM-based VR applications are developing rapidly, the construction industry has no dedicated framework for evaluating them. After an extensive literature review and expert interviews, the research team proposed a framework for evaluating BIM-based VR applications. It consists of 3 stages, 5 evaluation areas, 14 criteria and 29 indicators, focusing on the design phase of a project. To test its usefulness, the team applied it to five BIM-based VR applications using BIM-based design projects in Hong Kong, and discussed its comprehensiveness and suitability in expert interviews. The results confirmed that the framework evaluates comprehensive criteria and indicators consistently, in a quantitative and flexible way.",
+      "image": "/images/research/08.jpg",
+      "caption_ko": "두 명의 참가자가 VR 애플리케이션을 통해 소통하고 협력",
+      "caption_en": "Two participants communicating and collaborating through a VR application"
+    },
+    {
+      "title_ko": "설문조사를 통한 홍콩의 BIM 도입 현황 조사 연구",
+      "title_en": "Survey-based Study of BIM Adoption in Hong Kong",
+      "grant": "Grant No.: 9231355, PI",
+      "body_ko": "BIM 도입 현황을 기준으로 홍콩의 BIM 시장을 분석\nBIM 도입의 주요 장애 요소 식별\nCIC(건설산업위원회) 및 업계를 위한 BIM 도입 촉진 전략 및 실행 방안 제안\n향후 홍콩의 BIM 도입 수준을 평가하기 위한 벤치마킹 방법론 구축",
+      "body_en": "Analyze Hong Kong's BIM market based on the current state of BIM adoption\nIdentify the main barriers to BIM adoption\nPropose strategies and action plans to promote BIM adoption for the CIC (Construction Industry Council) and the industry\nEstablish a benchmarking methodology for assessing future levels of BIM adoption in Hong Kong",
+      "image": "/images/research/09.jpg",
+      "caption_ko": "홍콩 건설 산업 내 BIM 선도 기업, 도입 기업, 및 후발 기업의 분포와 BIM 활용 패턴 분석. 조사된 BIM 활용 사례는 홍콩 개발국(DEVB)의 \"BIM 도입에 관한 기술 회람(Works)\"(건설산업위원회, 2020)에서 제시한 20가지 BIM 활용 사례를 포함한다.",
+      "caption_en": "Distribution of BIM leaders, adopters and laggards in the Hong Kong construction industry and their patterns of BIM use. The BIM uses surveyed include the 20 BIM uses listed in the Development Bureau (DEVB) \"Technical Circular (Works) on Adoption of BIM\" (Construction Industry Council, 2020)."
+    }
+  ]
+}

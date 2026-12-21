@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>국민대 스마트건설관리연구실 (LIIM)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#042e85;--deep:#010323;--ink:#111;--txt:#333;--mute:#777;--line:#e5e5e5;--soft:#f5f6f8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--txt);line-height:1.65;background:#fff;font-size:15px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.en{color:var(--mute);font-size:.92em}
+
+/* top utility bar */
+.topnav{border-bottom:1px solid var(--line);font-size:13px;color:#555}
+.topnav .wrap{display:flex;justify-content:flex-end;height:42px}
+.topnav span{display:flex;align-items:center;padding:0 14px;border-left:1px solid var(--line)}
+.topnav span:last-child{border-right:1px solid var(--line)}
+
+/* header */
+header.hd{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);box-shadow:0 1px 0 rgba(0,0,0,.05)}
+header.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:90px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:44px;width:auto}
+.brand .lab{border-left:1px solid #ccd3e3;padding-left:14px;line-height:1.3}
+.brand .lab b{display:block;color:var(--navy);font-size:15px;font-weight:700;letter-spacing:-.2px}
+.brand .lab small{display:block;color:#444;font-size:11.5px}
+.gnb{display:flex;gap:8px;height:100%}
+.gnb>li{list-style:none;position:relative;display:flex;align-items:center}
+.gnb>li>a{display:flex;align-items:center;gap:8px;padding:0 20px;height:100%;font-size:17px;font-weight:500;color:var(--ink)}
+.gnb>li>a::after{content:"";width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-3px);margin-left:4px}
+.gnb>li:hover>a,.gnb>li.on>a{color:var(--navy)}
+.gnb .dd{position:absolute;top:100%;left:0;min-width:190px;background:rgba(255,255,255,.97);box-shadow:0 8px 22px rgba(0,0,0,.1);border-top:3px solid var(--navy);list-style:none;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
+.gnb>li:hover .dd{opacity:1;visibility:visible;transform:none}
+.gnb .dd a{display:block;padding:11px 20px;font-size:14px;color:#333;border-bottom:1px solid #eee;background:rgba(226,227,227,.28)}
+.gnb .dd a:hover{color:var(--navy);background:#fff;font-weight:500}
+.burger{display:none;background:none;border:0;width:30px;height:22px;position:relative;cursor:pointer}
+.burger i{position:absolute;left:0;width:100%;height:2px;background:#111}
+.burger i:nth-child(1){top:0}.burger i:nth-child(2){top:10px}.burger i:nth-child(3){top:20px}
+@media(max-width:1000px){
+  .gnb{display:none;position:absolute;top:90px;left:0;right:0;background:#fff;flex-direction:column;height:auto;padding:10px 0;box-shadow:0 10px 20px rgba(0,0,0,.08)}
+  .gnb.open{display:flex}.gnb>li{display:block}.gnb>li>a{height:auto;padding:12px 22px}
+  .gnb .dd{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding-left:16px}
+  .burger{display:block}.brand .lab{display:none}
+}
+
+/* hero */
+.hero{height:calc(100vh - 132px);min-height:460px;max-height:640px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;background:#333 none center/cover no-repeat;color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.hero .t{position:relative;animation:fadeup 1.4s ease}
+.hero h2{font-weight:100;font-size:clamp(30px,5.4vw,66px);letter-spacing:2px;color:rgba(255,255,255,.55);line-height:1.15}
+.hero p{margin-top:18px;font-weight:300;font-size:clamp(14px,1.7vw,20px);letter-spacing:.5px;color:rgba(255,255,255,.85)}
+.hero p b{font-weight:500}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* home sections */
+.hsec{padding:70px 0 0}
+.hsec:last-of-type{padding-bottom:90px}
+.htit{font-size:26px;font-weight:400;color:var(--ink);padding-bottom:12px;border-bottom:1px solid #333;letter-spacing:.3px}
+.htit small{font-size:14px;color:var(--mute);margin-left:10px}
+.plist{list-style:none}
+.plist li{border-bottom:1px solid #e9e9e9}
+.plist a{display:flex;justify-content:space-between;gap:20px;padding:13px 8px;font-size:14.5px;color:#1d2b5a}
+.plist a:hover{background:var(--soft);color:var(--navy)}
+.plist a span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.plist a .d{flex:none;color:#999;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.mapimg{display:block;margin-top:26px;border:1px solid var(--line)}
+.mapimg img{width:100%}
+.nvbtn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:#03c75a;color:#fff;padding:9px 16px;font-size:14px;font-weight:500;border-radius:3px}
+.nvbtn b{background:#fff;color:#03c75a;width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;border-radius:2px}
+.contact-list{list-style:none;margin-top:22px}
+.contact-list li{display:flex;gap:14px;padding:12px 0}
+.contact-list svg{flex:none;width:24px;height:24px;fill:var(--navy)}
+.contact-list p{font-size:14.5px;color:#444;line-height:1.7}
+.banners{display:grid;gap:12px;margin-top:40px}
+.banners a{display:flex;align-items:center;justify-content:center;gap:16px;height:96px;border:1px solid #ddd;border-radius:6px;transition:.2s}
+.banners a:hover{border-color:var(--navy);box-shadow:0 4px 14px rgba(4,46,133,.08)}
+.banners img{height:56px;width:auto}
+.banners .tx{text-align:left;line-height:1.3}
+.banners .tx b{display:block;font-size:22px;color:var(--navy);font-weight:700}
+.banners .tx small{font-size:13px;color:#555;letter-spacing:.3px}
+
+/* footer */
+footer.ft{background:var(--deep);color:#fff;padding:50px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap}
+footer .fl{display:flex;align-items:center;gap:14px}
+footer .fl .lg img{height:40px;width:auto}
+footer .fl small{font-size:12px;line-height:1.4;color:#fff}
+footer .fr{text-align:right;font-size:13.5px;line-height:1.9;color:#dfe3f2}
+footer .fr b{display:block;font-size:15px;color:#fff;margin-bottom:6px}
+footer .copy{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;margin-top:10px;font-size:12px;color:#8e93ad}
+.totop{position:fixed;right:24px;bottom:24px;width:42px;height:42px;background:var(--navy);display:flex;align-items:center;justify-content:center;border-radius:3px;z-index:50;opacity:0;visibility:hidden;transition:.3s}
+.totop.show{opacity:1;visibility:visible}
+.totop svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
+
+/* sub page */
+.sban{height:300px;display:flex;align-items:center;position:relative;background:#233 center/cover no-repeat;color:#fff}
+.sban::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.sban .wrap{position:relative;width:100%}
+.sban h1{font-size:45px;font-weight:700;line-height:1.2;animation:fadeup .8s ease}
+.sban h1 small{display:block;font-size:17px;font-weight:300;margin-top:8px;opacity:.9;letter-spacing:.4px}
+.subbody{display:grid;grid-template-columns:180px 1fr;gap:50px;padding:50px 22px 110px}
+.side h3{font-size:20px;font-weight:500;color:#333;padding-top:14px;position:relative;margin-bottom:18px}
+.side h3::before{content:"";position:absolute;top:0;left:0;width:30px;height:3px;background:var(--navy)}
+.side ul{list-style:none}
+.side li a{display:block;padding:9px 8px;font-size:14px;color:#444;border-bottom:1px solid #e8e8e8}
+.side li a:hover{color:var(--navy)}
+.side li a.on{color:var(--navy);font-weight:700}
+@media(max-width:860px){.subbody{grid-template-columns:1fr;gap:20px}.side ul{display:flex;flex-wrap:wrap;gap:4px}.side li a{border:1px solid #e3e3e3}}
+.page{display:none}.page.on{display:block}
+.ptit{font-size:24px;font-weight:700;color:var(--ink);margin-bottom:26px}
+.ptit .en{font-weight:400;font-size:15px;margin-left:8px}
+
+/* person rows */
+.person{display:grid;grid-template-columns:167px 1fr;gap:42px;padding:36px 0;border-bottom:1px solid #e2e2e2;align-items:center}
+.person:first-of-type{padding-top:4px}
+.person .ph{width:167px;aspect-ratio:167/215;border-radius:15px;overflow:hidden;background:#eef0f4}
+.person .ph img{width:100%;height:100%;object-fit:cover}
+.person h4{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.person h4 .en{font-weight:500;font-size:15px;color:#555;margin-left:4px}
+.person ul{list-style:none}
+.person li{font-size:14.5px;color:#444;padding:2px 0 2px 12px;position:relative}
+.person li::before{content:"·";position:absolute;left:0}
+.person li .en{display:block;font-size:13.5px}
+.person li a{color:var(--navy)}
+.person.prof{grid-template-columns:167px 1fr;align-items:start}
+@media(max-width:600px){.person{grid-template-columns:120px 1fr;gap:20px}.person .ph{width:120px}}
+.cvsec h5{font-size:17px;color:var(--navy);font-weight:700;margin:34px 0 10px;padding-bottom:8px;border-bottom:1px solid #cfd6e6}
+.cvsec h5 .en{font-weight:400;margin-left:6px}
+.cvsec h6{font-size:15px;margin:14px 0 4px;color:#222}
+.cvsec h6 .en{font-weight:400;margin-left:6px}
+.cvsec p{font-size:14.5px;color:#444}
+.cvsec .trp{margin-top:10px;background:var(--soft);padding:14px 16px;border-left:3px solid var(--navy);color:#555}
+.cvsec ul{list-style:none}
+.cvsec li{font-size:14.5px;color:#444;padding:4px 0 4px 12px;position:relative}
+.cvsec li::before{content:"·";position:absolute;left:0}
+.cvsec li .en{display:block;font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--soft);border:1px solid #e3e6ee;padding:7px 14px;font-size:14px;color:#333}
+.plain{padding:16px 0;border-bottom:1px solid #e8e8e8}
+.plain b{color:var(--ink)}
+.plain p{font-size:14px;color:#555}
+.grpt{font-size:17px;font-weight:700;color:var(--navy);margin:40px 0 4px}
+.grpt:first-child{margin-top:0}
+.grpt .en{font-weight:400;margin-left:6px}
+
+/* about */
+.lead{font-size:16px;color:#333;line-height:1.95}
+.lead h3{font-size:22px;color:var(--navy);margin-bottom:4px}
+.lead .sub{color:var(--mute);font-size:14.5px;margin-bottom:22px;display:block}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0}
+.areas div{border:1px solid #e3e6ee;border-top:3px solid var(--navy);padding:16px 18px;background:#fff}
+.areas b{display:block;color:var(--ink);font-size:15.5px}
+.areas span{color:var(--mute);font-size:13.5px}
+.lead .enp{margin-top:18px;background:var(--soft);padding:18px 20px;color:#555;font-size:14.5px;line-height:1.85}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.gallery div{aspect-ratio:370/250;overflow:hidden;border-radius:6px;background:#eef0f4}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery div:hover img{transform:scale(1.05)}
+@media(max-width:600px){.areas{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* research */
+.rs{padding:34px 0;border-bottom:1px solid #e2e2e2}
+.rs:first-child{padding-top:0}
+.rs h4{font-size:18px;font-weight:700;color:var(--ink);line-height:1.5}
+.rs h4 .en{display:block;font-weight:500;font-size:14.5px;color:#555;margin-top:2px}
+.rs .grant{display:inline-block;margin:8px 0 14px;font-size:12.5px;color:var(--navy);background:#eef2fb;padding:3px 10px;border-radius:3px}
+.rs .ko p,.rs .ko li{font-size:14.5px;color:#444;line-height:1.85}
+.rs .ensum{margin-top:12px;font-size:13.5px;color:#666;background:var(--soft);padding:12px 16px;line-height:1.8}
+.rs ul{list-style:none}
+.rs li{padding-left:12px;position:relative}
+.rs li::before{content:"·";position:absolute;left:0}
+.rs figure{margin-top:20px;border:1px solid #eee;padding:16px;text-align:center;border-radius:6px}
+.rs figure img{margin:0 auto;max-height:480px}
+.rs figcaption{margin-top:12px;font-size:13.5px;color:#555}
+.rs figcaption .en{display:block;font-size:12.5px}
+
+/* board tables */
+.bhead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px;font-size:13.5px;color:#555}
+table.board{width:100%;border-collapse:collapse;font-size:14px}
+table.board th{font-weight:700;color:#333;padding:14px 10px;border-bottom:1px solid #ccc;text-align:center;white-space:nowrap}
+table.board td{padding:16px 10px;border-bottom:1px solid #e9e9e9;color:#444;vertical-align:middle}
+table.board td.c{text-align:center;color:#666;white-space:nowrap}
+table.board tr.notice td{background:#f4f4f5}
+table.board tr.notice td.c:first-child{font-weight:500;color:#333}
+table.board td .en{display:block;font-size:13px}
+.board .row{cursor:pointer}
+.board .row:hover td{background:#fafbfd}
+.board .row td.t{color:#1d2b5a}
+.board .row.open td.t{color:var(--navy);font-weight:500}
+.board .det td{background:#fbfbfc;padding:0 18px}
+.board .det .in{padding:18px 0}
+.gal{display:grid;gap:10px;margin-top:4px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.gal.g1{grid-template-columns:1fr;max-width:760px}
+.gal.g2{grid-template-columns:repeat(2,1fr);max-width:760px}
+.gal.g2 img{aspect-ratio:376/252}
+.gal.g3{grid-template-columns:repeat(3,1fr);max-width:760px}
+.gal.g3 img{aspect-ratio:3/2}
+.cnt{display:inline-block;min-width:22px;margin-left:6px;font-size:11.5px;color:var(--navy);border:1px solid #c7d1ea;border-radius:10px;padding:0 6px;text-align:center}
+.pubh{font-size:17px;font-weight:700;color:var(--navy);margin:44px 0 12px}
+.pubh:first-child{margin-top:0}
+.pubh .en{font-weight:400;margin-left:6px}
+.note{font-size:13px;color:#777;margin:-6px 0 12px}
+
+/* contact page */
+.cbox{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px}
+@media(max-width:860px){.cbox{grid-template-columns:1fr}}
+
+.fade{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.fade.in{opacity:1;transform:none}
+
+.sban.dim::before{background:rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+
+<nav class="topnav"><div class="wrap"><span id="tTel"></span><span id="tMail"></span></div></nav>
+
+<header class="hd"><div class="wrap">
+  <a class="brand" href="#home"><img id="logoTop" src="images/logo.jpg" alt="국민대학교 KOOKMIN UNIVERSITY"><span class="lab"><b id="labKo"></b><small id="labEn"></small></span></a>
+  <ul class="gnb" id="gnb"></ul>
+  <button class="burger" id="burger" aria-label="메뉴"><i></i><i></i><i></i></button>
+</div></header>
+
+<div id="loading" style="padding:120px 0;text-align:center;color:#777">불러오는 중…</div>
+
+<main class="page" id="p-home">
+  <section class="hero" id="hero"><div class="t"><h2 id="heroTitle"></h2><p><b id="heroL1"></b><br><span id="heroL2"></span></p></div></section>
+  <div class="wrap">
+    <section class="hsec fade"><h3 class="htit">RECENT NEWS<small>최근 소식</small></h3><ul class="plist" id="hNews"></ul></section>
+    <section class="hsec fade"><h3 class="htit">RESEARCH<small>연구 과제</small></h3><ul class="plist" id="hRs"></ul></section>
+    <section class="hsec fade"><h3 class="htit">PUBLICATIONS<small>최근 논문</small></h3><ul class="plist" id="hPub"></ul></section>
+    <section class="hsec fade two">
+      <div><h3 class="htit">LOCATION<small>오시는 길</small></h3><div class="mapbox"></div></div>
+      <div><h3 class="htit">CONTACT US<small>연락처</small></h3><ul class="contact-list"></ul></div>
+    </section>
+    <section class="hsec fade"><div class="banners">
+      <a href="https://www.kookmin.ac.kr/" target="_blank" rel="noopener"><img class="logoImg" src="images/logo.jpg" alt="국민대학교"><span class="tx"><b>건설시스템공학부</b><small>School of Civil and Environmental Engineering</small></span></a>
+    </div></section>
+  </div>
+</main>
+
+<div class="page" id="subwrap">
+  <section class="sban" id="sban"><div class="wrap"><h1 id="sbTitle"></h1></div></section>
+  <div class="wrap subbody">
+    <aside class="side"><h3 id="sideTitle"></h3><ul id="sideList"></ul></aside>
+    <div class="content">
+      <section class="page" id="p-about"><div class="lead fade" id="aboutLead"></div><div class="gallery fade" id="aboutGal"></div></section>
+      <section class="page" id="p-professor"><div id="profWrap"></div></section>
+      <section class="page" id="p-postdoc"><div id="pdWrap"></div></section>
+      <section class="page" id="p-ms"><div id="msWrap"></div></section>
+      <section class="page" id="p-phd"><div id="phdWrap"></div></section>
+      <section class="page" id="p-alumni"><div id="alWrap"></div></section>
+      <section class="page" id="p-research"><div id="rsWrap"></div></section>
+      <section class="page" id="p-publication">
+        <h4 class="pubh">국제 학술지 논문<span class="en">Refereed Journal Publications</span></h4>
+        <p class="note">[ ] Impact factor (JCR), Ranking (JCR) · 피인용지수, 분야 내 순위</p>
+        <table class="board"><thead><tr><th style="width:70px">번호</th><th>논문</th><th style="width:70px">연도</th></tr></thead><tbody id="jBody"></tbody></table>
+        <h4 class="pubh">박사 학위 논문<span class="en">Ph.D. Dissertation</span></h4>
+        <table class="board"><tbody id="dBody"></tbody></table>
+        <h4 class="pubh">국제 학술대회 발표 논문<span class="en">Refereed Conference/Symposia Proceedings</span></h4>
+        <table class="board"><thead><tr><th style="width:70px">번호</th><th>논문</th><th style="width:70px">연도</th></tr></thead><tbody id="cBody"></tbody></table>
+      </section>
+      <section class="page" id="p-teaching"><table class="board"><thead><tr><th style="width:70px">번호</th><th>과목</th><th style="width:130px">기간</th></tr></thead><tbody id="tBody"></tbody></table></section>
+      <section class="page" id="p-news">
+        <div class="bhead"><span id="newsTotal"></span><span>제목을 누르면 내용과 사진이 펼쳐집니다</span></div>
+        <table class="board"><thead><tr><th style="width:70px">번호</th><th>제목</th><th style="width:100px">날짜</th></tr></thead><tbody id="newsBody"></tbody></table>
+      </section>
+      <section class="page" id="p-contact">
+        <div class="lead fade"><h3 id="ctTitle"></h3><span class="sub" id="ctSub"></span></div>
+        <div class="cbox fade"><div class="mapbox"></div><ul class="contact-list" style="margin-top:0"></ul></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<footer class="ft"><div class="wrap">
+  <div class="fl"><span class="lg"><img id="logoWhite" src="images/logowhite.png" alt="국민대학교"></span><small id="ftLab"></small></div>
+  <div class="fr" id="ftRight"></div>
+  <p class="copy">COPYRIGHT © Laboratory for Integrated Infrastructure Management (LIIM) at Kookmin University. ALL RIGHT RESERVED</p>
+</div></footer>
+<a class="totop" id="totop" href="#" aria-label="맨 위로"><svg viewBox="0 0 24 24"><path d="M5 4h14M12 20V8M6 13l6-6 6 6"/></svg></a>
+
+<script>
+/* 내용은 data/*.json 에서 불러옵니다. 관리자 페이지(/admin)에서 수정하세요. */
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const bi=(a,b)=>`${esc(a)}${b?`<span class="en">${esc(b)}</span>`:''}`;
+const u=p=>!p?'':(/^(https?:|data:)/.test(p)?p:String(p).replace(/^\//,''));
+const $=id=>document.getElementById(id);
+const FILES=['site','professor','members','research','publications','teaching','news'];
+
+const MENU=[
+ {k:"intro",t:"연구실소개",bg:"about",items:[["about","연구실 소개","About LIIM"],["professor","지도교수","Professor"],["postdoc","박사 후 연구원","Postdoctoral Researchers"],["ms","석사과정","M.S. Students"],["phd","박사과정","Ph.D. Students"],["alumni","졸업생 · 이전 구성원","Alumni"]]},
+ {k:"rs",t:"연구",bg:"research",items:[["research","연구 과제","Research Projects"]]},
+ {k:"pub",t:"논문",bg:"publication",items:[["publication","논문 실적","Publications"]]},
+ {k:"tc",t:"강의",bg:"teaching",items:[["teaching","담당 과목","Classes"]]},
+ {k:"nw",t:"소식",bg:"news",items:[["news","연구실 소식","News"]]},
+ {k:"ct",t:"오시는 길",bg:"contact",items:[["contact","연락처 · 위치","Contact"]]}];
+const PAGE={};MENU.forEach(m=>m.items.forEach(i=>PAGE[i[0]]={menu:m,ko:i[1],en:i[2]}));
+const MEMBER_PAGES=["professor","postdoc","ms","phd","alumni"];
+gnb.innerHTML=MENU.map(m=>`<li data-k="${m.k}"><a href="#${m.items[0][0]}">${m.t}</a><ul class="dd">${m.items.map(i=>`<li><a href="#${i[0]}">${i[1]}</a></li>`).join('')}</ul></li>`).join('');
+burger.onclick=()=>gnb.classList.toggle('open');
+
+let D={},NEWS=[];
+Promise.all(FILES.map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()})))
+ .then(arr=>{FILES.forEach((f,i)=>D[f]=arr[i]);render();loading.remove();route()})
+ .catch(err=>{loading.innerHTML=`내용을 불러오지 못했습니다 (${esc(err.message)}).<br><small>이 홈페이지는 웹 서버(GitHub Pages 등)에서 열어야 합니다. 파일을 더블클릭해서 열면 데이터를 읽을 수 없습니다.</small>`});
+
+const ICON={pin:'<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>',tel:'<svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm4.2 4.3-1.4 1.1c.9 2.9 3.2 5.2 6 6.1l1.2-1.4c.2-.3.6-.3.9-.2l2 1c.3.1.4.4.4.7v1.6c0 .4-.3.8-.8.8C10.3 17 7 13.7 6.9 7.6c0-.4.4-.8.8-.8h1.6c.3 0 .6.2.7.5l.7 2c.1.3 0 .6-.2.8z"/></svg>',mail:'<svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7v2.2l8 5 8-5V7z"/></svg>'};
+const lines=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const body=s=>{const L=lines(s);return L.length>1?`<ul>${L.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p>${esc(L[0]||'')}</p>`};
+
+function render(){
+  const S=D.site;
+  tTel.textContent='Tel. '+S.tel;tMail.textContent=S.email;
+  logoTop.src=u(S.logo);document.querySelectorAll('.logoImg').forEach(i=>i.src=u(S.logo));logoWhite.src=u(S.logo_white);
+  labKo.textContent=S.lab_name_ko;labEn.innerHTML=esc(S.lab_name_en).replace(' Infrastructure','<br>Infrastructure');
+  hero.style.backgroundImage=`url("${u(S.hero_image)}")`;heroTitle.textContent=S.hero_title;heroL1.textContent=S.hero_line1;heroL2.textContent=S.hero_line2;
+  const naver=S.naver_map_url;
+  document.querySelectorAll('.mapbox').forEach(b=>b.innerHTML=`<a class="mapimg" style="margin-top:${b.closest('.cbox')?0:26}px" href="${esc(naver)}" target="_blank" rel="noopener"><img src="${u(S.map_image)}" alt="지도"></a><a class="nvbtn" href="${esc(naver)}" target="_blank" rel="noopener"><b>N</b>네이버 지도에서 보기</a>`);
+  document.querySelectorAll('.contact-list').forEach(l=>l.innerHTML=`<li>${ICON.pin}<p>${esc(S.address_ko)}<br>${esc(S.address_en)}</p></li><li>${ICON.tel}<p>Tel: ${esc(S.tel)}</p></li><li>${ICON.mail}<p>${esc(S.email)}</p></li>`);
+  ctTitle.textContent='Laboratory for Integrated Infrastructure Management (LIIM) at Kookmin University';ctSub.textContent='국민대학교 건설시스템공학부 '+S.lab_name_ko;
+  ftLab.innerHTML=esc(S.lab_name_en).replace(' Infrastructure','<br>Infrastructure')+' (LIIM)';
+  ftRight.innerHTML=`<b>국민대학교 ${esc(S.lab_name_ko.replace(/\s*\(LIIM\)/,''))}</b>${esc(S.lab_name_en)} (LIIM)<br>School of Civil and Environmental Engineering, Kookmin University<br>${esc(S.address_ko.replace('국민대학교 창의공과대학 ',''))}<br>Tel) ${esc(S.tel)} / E-mail) ${esc(S.email)}`;
+
+  /* about */
+  aboutLead.innerHTML=`<h3>국민대학교 ${esc(S.lab_name_ko)}</h3><span class="sub">${esc(S.lab_name_en)} (LIIM) at Kookmin University</span>${esc(S.about_ko)}
+   <div class="areas">${(S.areas||[]).map(a=>`<div><b>${esc(a.ko)}</b><span>${esc(a.en)}</span></div>`).join('')}</div><p class="enp">${esc(S.about_en)}</p>`;
+  aboutGal.innerHTML=(S.gallery||[]).map(g=>`<div><img src="${u(g)}" alt="" loading="lazy"></div>`).join('');
+
+  /* professor */
+  const P=D.professor;
+  const info=(P.info||[]).map(i=>`<li>${esc(i.label)} : ${/@/.test(i.value)?`<a href="mailto:${esc(i.value)}">${esc(i.value)}</a>`:esc(i.value)}${i.value_en?`<span class="en">${esc(i.value_en)}</span>`:''}</li>`).join('');
+  const cv=(P.cv||[]).map(s=>{let o=`<h5>${esc(s.title_ko)}<span class="en">${esc(s.title_en)}</span></h5>`;
+    if(s.body_ko||s.body_en)o+=`<p>${esc(s.body_ko)}</p>${s.body_en?`<p class="trp">${esc(s.body_en)}</p>`:''}`;
+    let open=false;(s.items||[]).forEach(it=>{if(it.heading){if(open)o+='</ul>';o+=`<h6>${esc(it.ko)}<span class="en">${esc(it.en)}</span></h6><ul>`;open=true}else{if(!open){o+='<ul>';open=true}o+=`<li>${esc(it.ko)}<span class="en">${esc(it.en)}</span></li>`}});
+    return o+(open?'</ul>':'')}).join('');
+  profWrap.innerHTML=`<div class="person prof fade"><div class="ph"><img src="${u(P.photo)}" alt="${esc(P.name_ko)}"></div><div><h4>${esc(P.name_ko)} <span class="en">(${esc(P.name_en)}) ${esc(P.degree)}</span></h4><ul>${info}</ul></div></div><div class="cvsec fade">${cv}</div>`;
+
+  /* members */
+  const M=D.members;
+  const person=(p,course,courseEn)=>`<div class="person fade"><div class="ph">${p.photo?`<img src="${u(p.photo)}" alt="${esc(p.name_ko||p.name_en)}" loading="lazy">`:''}</div><div>
+    <h4>${p.name_ko?`${esc(p.name_ko)} <span class="en">(${esc(p.name_en)})</span>`:esc(p.name_en)}</h4><ul>
+    <li>과정 : ${course}<span class="en">${courseEn}</span></li>
+    <li>연구 분야 : ${p.research_ko?esc(p.research_ko):'-'}${p.research_en?`<span class="en">${esc(p.research_en)}</span>`:''}</li>
+    ${p.current_ko||p.current_en?`<li>현 소속 : ${esc(p.current_ko)}<span class="en">${esc(p.current_en)}</span></li>`:''}</ul></div></div>`;
+  const grp=(ko,en)=>`<h4 class="grpt">${ko}<span class="en">${en}</span></h4>`;
+  pdWrap.innerHTML=(M.postdocs||[]).map(p=>person(p,"박사 후 연구원","Postdoctoral Researcher, Kookmin University")).join('');
+  msWrap.innerHTML=grp("국민대학교 석사과정","M.S. Students, Kookmin University")+(M.ms_students||[]).map(p=>person(p,"석사과정","M.S. Student, Kookmin University")).join('');
+  phdWrap.innerHTML=((M.phd_kookmin||[]).length?grp("국민대학교 박사과정","Ph.D. Students, Kookmin University")+M.phd_kookmin.map(p=>person(p,"박사과정","Ph.D. Student, Kookmin University")).join(''):'')
+    +((M.phd_cityu||[]).length?grp("홍콩시립대학교 박사과정","Ph.D. Students, City University of Hong Kong")+M.phd_cityu.map(p=>person(p,"박사과정 (홍콩시립대학교)","Ph.D. Student, City University of Hong Kong")).join(''):'');
+  alWrap.innerHTML=((M.alumni_ms||[]).length?grp("석사 졸업생","Former M.S. Students")+M.alumni_ms.map(p=>person(p,"석사 졸업 (국민대학교)","M.S., Kookmin University")).join(''):'')
+    +((M.alumni_phd||[]).length?grp("박사 졸업생","Former Ph.D. Students")+M.alumni_phd.map(p=>person(p,"박사 졸업 (홍콩시립대학교)","Ph.D., City University of Hong Kong")).join(''):'')
+    +((M.qualifying_panel||[]).length?grp("박사 자격심사 위원 참여","Ph.D. Qualifying Panel")+`<div class="chips fade" style="margin-top:14px">${M.qualifying_panel.map(p=>`<span>${esc(p.name)}</span>`).join('')}</div>`:'')
+    +(M.other_alumni||[]).map(o=>grp(esc(o.group_ko),esc(o.group_en))+`<div class="plain fade"><b>${esc(o.name)}</b><p>${esc(o.desc_ko)} · ${esc(o.desc_en)}</p></div>`).join('');
+
+  /* research */
+  const R=D.research.projects||[];
+  rsWrap.innerHTML=R.map(r=>`<article class="rs fade"><h4>${bi(r.title_ko,r.title_en)}</h4>${r.grant?`<span class="grant">${esc(r.grant)}</span>`:''}
+    <div class="ko">${body(r.body_ko)}</div>${r.body_en?`<p class="ensum">${lines(r.body_en).map(esc).join(' · ')}</p>`:''}
+    ${r.image?`<figure><img src="${u(r.image)}" alt="" loading="lazy"><figcaption>${bi(r.caption_ko,r.caption_en)}</figcaption></figure>`:''}</article>`).join('');
+
+  /* publications */
+  const PB=D.publications;
+  const prow=a=>a.map((p,i)=>`<tr><td class="c">${a.length-i}</td><td>${esc(p.text)}</td><td class="c">${esc(p.year)}</td></tr>`).join('');
+  jBody.innerHTML=prow(PB.journals||[]);cBody.innerHTML=prow(PB.conferences||[]);
+  const ds=PB.dissertation||{};dBody.innerHTML=`<tr><td class="c" style="width:70px">-</td><td>${esc(ds.text_en)}${ds.text_ko?`<span class="en">${esc(ds.text_ko)}</span>`:''}</td><td class="c" style="width:70px">${esc(ds.year)}</td></tr>`;
+
+  /* teaching */
+  const T=D.teaching.classes||[];
+  tBody.innerHTML=T.map((c,i)=>`<tr class="${c.current?'notice':''}"><td class="c">${c.current?'현재':T.length-i}</td><td>${esc(c.name_ko)}<span class="en">${esc(c.name_en)}</span></td><td class="c">${esc(c.period)}</td></tr>`).join('');
+
+  /* news */
+  NEWS=D.news.items||[];newsTotal.textContent=`Total ${NEWS.length}`;
+  const gal=L=>L&&L.length?`<div class="gal g${Math.min(L.length,3)}">${L.map(x=>`<img src="${u(x)}" alt="" loading="lazy">`).join('')}</div>`:'';
+  newsBody.innerHTML=NEWS.map((n,i)=>`<tr class="row" data-i="${i}"><td class="c">${NEWS.length-i}</td><td class="t">${esc(n.title_ko)}${n.images&&n.images.length?`<span class="cnt">📷 ${n.images.length}</span>`:''}</td><td class="c">${esc(n.year)}.${esc(n.month)}</td></tr>
+   <tr class="det" id="det${i}" style="display:none"><td></td><td colspan="2"><div class="in"><p style="color:#333">${esc(n.title_ko)}</p><p class="en" style="margin:4px 0 14px">${esc(n.title_en)}</p>${gal(n.images)}</div></td></tr>`).join('');
+
+  /* home lists */
+  hNews.innerHTML=NEWS.slice(0,6).map((n,i)=>`<li><a href="#news" data-open="${i}"><span>${esc(n.title_ko)}</span><span class="d">${esc(n.year)}.${esc(n.month)}</span></a></li>`).join('');
+  hRs.innerHTML=R.slice(0,5).map(r=>`<li><a href="#research"><span>${esc(r.title_ko)}</span><span class="d">${esc(String(r.grant||'').replace(/Grant No.:\s*/,''))}</span></a></li>`).join('');
+  hPub.innerHTML=(PB.journals||[]).slice(0,5).map(p=>`<li><a href="#publication"><span>${esc(p.text)}</span><span class="d">${esc(p.year)}</span></a></li>`).join('');
+}
+newsBody.addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;const d=$('det'+r.dataset.i);const o=d.style.display==='none';d.style.display=o?'':'none';r.classList.toggle('open',o)});
+hNews.addEventListener('click',e=>{const a=e.target.closest('a');if(a)window.__openNews=+a.dataset.open});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+function route(){
+  if(!D.site)return;
+  const k=(location.hash||'#home').slice(1);const key=PAGE[k]?k:'home';
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));
+  gnb.querySelectorAll(':scope>li').forEach(li=>li.classList.remove('on'));gnb.classList.remove('open');
+  if(key==='home'){$('p-home').classList.add('on')}
+  else{
+    const P=PAGE[key],m=P.menu,B=D.site.banners||{};subwrap.classList.add('on');$('p-'+key).classList.add('on');
+    sbTitle.innerHTML=`${P.ko}<small>${P.en}</small>`;
+    sban.style.backgroundImage=`url("${u(B[MEMBER_PAGES.includes(key)?'members':m.bg])}")`;
+    sban.classList.toggle('dim',['teaching','news','contact'].includes(m.bg));
+    sideTitle.textContent=m.t;
+    sideList.innerHTML=m.items.map(i=>`<li><a href="#${i[0]}" class="${i[0]===key?'on':''}">${i[1]}</a></li>`).join('');
+    gnb.querySelector(`[data-k="${m.k}"]`).classList.add('on');
+  }
+  window.scrollTo(0,0);
+  document.querySelectorAll('.page.on .fade:not(.in)').forEach(el=>io.observe(el));
+  if(key==='news'&&window.__openNews!=null){const r=newsBody.querySelector(`tr.row[data-i="${window.__openNews}"]`);if(r){r.click();setTimeout(()=>r.scrollIntoView({block:'center'}),60)}window.__openNews=null}
+}
+addEventListener('hashchange',route);
+addEventListener('scroll',()=>totop.classList.toggle('show',scrollY>400));
+totop.onclick=e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'})};
+</script>
+</body>
+</html>

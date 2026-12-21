@@ -1,0 +1,82 @@
+{
+  "classes": [
+    {
+      "name_ko": "전산응용",
+      "name_en": "0589902: Application of Computational Method",
+      "period": "Present",
+      "current": true
+    },
+    {
+      "name_ko": "해외투자개발사업관리",
+      "name_en": "1649801: Overseas Investment Development Project Management",
+      "period": "Present",
+      "current": true
+    },
+    {
+      "name_ko": "가상 설계 및 시공, 홍콩시립대학교",
+      "name_en": "CA 5108: Virtual Design and Construction, City University of Hong Kong",
+      "period": "2018-2024",
+      "current": false
+    },
+    {
+      "name_ko": "교통공학, 홍콩시립대학교",
+      "name_en": "CA 2676: Transportation Engineering, City University of Hong Kong",
+      "period": "2021-2023",
+      "current": false
+    },
+    {
+      "name_ko": "건설 프로젝트 관리, 홍콩시립대학교",
+      "name_en": "CA4413: Construction Project Management, City University of Hong Kong",
+      "period": "2021-2023",
+      "current": false
+    },
+    {
+      "name_ko": "프로젝트 관리, 홍콩시립대학교",
+      "name_en": "CA5106: Project Management, City University of Hong Kong",
+      "period": "2021-2024",
+      "current": false
+    },
+    {
+      "name_ko": "생산 관리, 홍콩시립대학교",
+      "name_en": "CA5101: Production Management, City University of Hong Kong",
+      "period": "2021-2024",
+      "current": false
+    },
+    {
+      "name_ko": "교통 모델링, 홍콩시립대학교",
+      "name_en": "CA 3707: Transportation Modelling, City University of Hong Kong",
+      "period": "2018-2021",
+      "current": false
+    },
+    {
+      "name_ko": "건설 공법 및 장비, 홍콩시립대학교",
+      "name_en": "CA 3703: Construction methods and equipment, City University of Hong Kong",
+      "period": "2018-2023",
+      "current": false
+    },
+    {
+      "name_ko": "건설공학, 홍콩시립대학교",
+      "name_en": "CA 3704: Construction Engineering, City University of Hong Kong",
+      "period": "2020-2023",
+      "current": false
+    },
+    {
+      "name_ko": "통합 건축 프로젝트 개발, 홍콩시립대학교",
+      "name_en": "CA 4523: Integrated Building Project Development, City University of Hong Kong",
+      "period": "2018-2024",
+      "current": false
+    },
+    {
+      "name_ko": "공학 커뮤니케이션, 홍콩시립대학교",
+      "name_en": "CA 1167: Engineering Communication, City University of Hong Kong",
+      "period": "2019-2024",
+      "current": false
+    },
+    {
+      "name_ko": "건설 정보기술, 산호세주립대학교",
+      "name_en": "CE 239: Information Technology in Construction, San Jose State University",
+      "period": "2017",
+      "current": false
+    }
+  ]
+}
