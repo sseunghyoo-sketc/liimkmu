@@ -7,6 +7,9 @@ backend:
   repo: sseunghyoo-sketc/liimkmu
   branch: main
 
+site_url: https://liimkmu.com
+display_url: https://liimkmu.com
+
 logo:
   src: /logo.jpg
 
