@@ -353,7 +353,7 @@ function render(){
     <li>연구 분야 : ${p.research_ko?esc(p.research_ko):'-'}${p.research_en?`<span class="en">${esc(p.research_en)}</span>`:''}</li>
     ${p.current_ko||p.current_en?`<li>현 소속 : ${esc(p.current_ko)}<span class="en">${esc(p.current_en)}</span></li>`:''}</ul></div></div>`;
   const grp=(ko,en)=>`<h4 class="grpt">${ko}<span class="en">${en}</span></h4>`;
-  pdWrap.innerHTML=(M.postdocs||[]).map(p=>person(p,"박사 후 연구원","Postdoctoral Researcher, Kookmin University")).join('');
+  pdWrap.innerHTML=grp("국민대학교 박사 후 연구원","Postdoctoral Researchers, Kookmin University")+(M.postdocs||[]).map(p=>person(p,"박사 후 연구원","Postdoctoral Researcher, Kookmin University")).join('');
   msWrap.innerHTML=grp("국민대학교 석사과정","M.S. Students, Kookmin University")+(M.ms_students||[]).map(p=>person(p,"석사과정","M.S. Student, Kookmin University")).join('');
   phdWrap.innerHTML=((M.phd_kookmin||[]).length?grp("국민대학교 박사과정","Ph.D. Students, Kookmin University")+M.phd_kookmin.map(p=>person(p,"박사과정","Ph.D. Student, Kookmin University")).join(''):'')
     +((M.phd_cityu||[]).length?grp("홍콩시립대학교 박사과정","Ph.D. Students, City University of Hong Kong")+M.phd_cityu.map(p=>person(p,"박사과정 (홍콩시립대학교)","Ph.D. Student, City University of Hong Kong")).join(''):'');
